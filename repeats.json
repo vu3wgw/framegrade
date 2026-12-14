@@ -1,0 +1,242 @@
+[
+ [
+  "11",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "1102aa61a088e95000976f09c836b4ef900a3634513b91fe78f65b6b50f7c5af",
+   "quality": 48,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "21",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "7122f288ee02d2bae564b4303e2dda0b5c2a39d71cf1c592a2f6d609e1cf7a7a",
+   "quality": 55,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "22",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "6da1b1a93d673dff59222792ff2e824c5473656e175eb853158bd2dee5b4179b",
+   "quality": 92,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "23",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "178e3bcdda46addd22641eb81258069c4695d72a13be052f57be114e4a9afe36",
+   "quality": 94,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "6",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "da3210ace258749be7f631f4c9b4e9c6025a6dd6d9ecf61ee92bc6e6fee722b9",
+   "quality": 94,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "new",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "bfb8e4060e2635da455ceede7b49a2d8834cd25f1a25287c386db2b0401ee796",
+   "quality": 76,
+   "coverage": "distant"
+  }
+ ],
+ [
+  "11",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "1102aa61a088e95000976f09c836b4ef900a3634513b91fe78f65b6b50f7c5af",
+   "quality": 48,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "21",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "7122f288ee02d2bae564b4303e2dda0b5c2a39d71cf1c592a2f6d609e1cf7a7a",
+   "quality": 55,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "22",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "6da1b1a93d673dff59222792ff2e824c5473656e175eb853158bd2dee5b4179b",
+   "quality": 92,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "23",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "178e3bcdda46addd22641eb81258069c4695d72a13be052f57be114e4a9afe36",
+   "quality": 94,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "6",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "da3210ace258749be7f631f4c9b4e9c6025a6dd6d9ecf61ee92bc6e6fee722b9",
+   "quality": 94,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "new",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "bfb8e4060e2635da455ceede7b49a2d8834cd25f1a25287c386db2b0401ee796",
+   "quality": 76,
+   "coverage": "distant"
+  }
+ ],
+ [
+  "11",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "1102aa61a088e95000976f09c836b4ef900a3634513b91fe78f65b6b50f7c5af",
+   "quality": 48,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "21",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "7122f288ee02d2bae564b4303e2dda0b5c2a39d71cf1c592a2f6d609e1cf7a7a",
+   "quality": 55,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "22",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "6da1b1a93d673dff59222792ff2e824c5473656e175eb853158bd2dee5b4179b",
+   "quality": 92,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "23",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "178e3bcdda46addd22641eb81258069c4695d72a13be052f57be114e4a9afe36",
+   "quality": 94,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "6",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "da3210ace258749be7f631f4c9b4e9c6025a6dd6d9ecf61ee92bc6e6fee722b9",
+   "quality": 94,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "new",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "bfb8e4060e2635da455ceede7b49a2d8834cd25f1a25287c386db2b0401ee796",
+   "quality": 76,
+   "coverage": "distant"
+  }
+ ],
+ [
+  "11",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "1102aa61a088e95000976f09c836b4ef900a3634513b91fe78f65b6b50f7c5af",
+   "quality": 48,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "21",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "7122f288ee02d2bae564b4303e2dda0b5c2a39d71cf1c592a2f6d609e1cf7a7a",
+   "quality": 55,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "22",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "6da1b1a93d673dff59222792ff2e824c5473656e175eb853158bd2dee5b4179b",
+   "quality": 92,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "23",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "178e3bcdda46addd22641eb81258069c4695d72a13be052f57be114e4a9afe36",
+   "quality": 94,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "6",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "da3210ace258749be7f631f4c9b4e9c6025a6dd6d9ecf61ee92bc6e6fee722b9",
+   "quality": 94,
+   "coverage": "reference"
+  }
+ ],
+ [
+  "new",
+  {
+   "version": "6.0.0",
+   "build": "a6767448dc85fb97",
+   "sha256": "bfb8e4060e2635da455ceede7b49a2d8834cd25f1a25287c386db2b0401ee796",
+   "quality": 76,
+   "coverage": "distant"
+  }
+ ]
+]

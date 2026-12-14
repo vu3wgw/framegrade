@@ -1,0 +1,5 @@
+* text=auto eol=lf
+engine.py -text
+*.cmd text eol=crlf
+*.onnx binary
+*.npz binary

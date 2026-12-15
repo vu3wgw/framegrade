@@ -4,11 +4,11 @@ This standalone edition uses local CPU inference. It has no Luna, ChatGPT, API k
 
 ## Grade a still immediately
 
-This private repository includes the frozen model weights. Give a code-enabled assistant access to this repo and attach the original frames. A chat that can only browse GitHub cannot run the scorer.
+This public repository includes the frozen model weights. Give a code-enabled assistant access to this repo and attach the original frames. A chat that can only browse GitHub cannot run the scorer.
 
 > Read AGENTS.md in vu3wgw/framegrade, run grade.py on my attached image files, and report the actual FrameGrade 6 scores and coverage in upload order. If execution fails, explain why.
 
-From a terminal with authenticated Git access and Python 3.14, use the following commands.
+From a terminal with Git and Python 3.14, use the following commands.
 
 ```sh
 git clone https://github.com/vu3wgw/framegrade.git
